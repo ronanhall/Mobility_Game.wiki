@@ -3,6 +3,8 @@
 * Bounce pad gun
 * Bounce pads
 
+### Boosts
+
 ### Hazards and Obstacles
 * Slime
 
