@@ -1,7 +1,7 @@
 # Colour Palettes
 ## Menus and Other UI
 
-## Assets
+## Main Game Assets
 
 ## Levels
 ### Alien Planet
@@ -19,3 +19,5 @@
 ### Construction Site
 
 ### Steampunk
+
+# Concept Art
