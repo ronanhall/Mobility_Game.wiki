@@ -1,3 +1,5 @@
+## Folders
+
 ## Naming Standards
 Files should be named using...
 
