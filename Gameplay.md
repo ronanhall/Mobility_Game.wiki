@@ -10,31 +10,37 @@ A = strafe left
 
 D = strafe right
 
-Mouse = camera
+Mouse = aim gun and move camera
 
-RMB = fire bounce pad gun
+LMB = fire bounce pad gun
 
 ## Game Features
 ### Menus
-Level Select:
+**Level Select:**
 
-Controls:
+**Controls:**
 
-Settings:
+**Settings:**
 
-Scoreboard:
+**Scoreboard:**
 
-Exit:
+**Exit:**
+
+***
 
 ### Main Game Features
-Bounce pad gun:
+**Bounce pad gun:**
 
-Bounce pads:
+**Bounce pads:**
 
-Levels:
+**Levels:**
 
-Timer:
+**Timer:**
+
+***
 
 ### Boosts
+
+***
 
 ### Hazards and Obstacles
