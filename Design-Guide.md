@@ -28,3 +28,37 @@
 Likes: Competitive video games, mastering games, winning, skip buttons
 
 **Dislikes:** Losing, slow-paced games, story-based games
+
+***
+
+### The Angry Kid
+**Name:** Billy
+
+**Age:** 14
+
+**Occupation:** High school student
+
+**Catchphrase:** “That’s so gay.”
+
+**Favourite games:** Fortnite, FIFA, Call of Duty, Forza Horizon, Rocket League, Grand Theft Auto, Halo
+
+**Likes:** Online multiplayer games, trash talking other players
+
+**Dislikes:** School, being told what to do
+
+***
+
+### The Chilled-Out Teen
+**Name:** Steve
+
+**Age:** 18
+
+**Occupation:** High school student, fast food employee
+
+**Catchphrase:** “Was that cash or credit?”
+
+**Favourite games:** Stardew Valley, Animal Crossing, Minecraft, Legend of Zelda, Pokémon, Genshin Impact
+
+**Likes:** Solo games, relaxing, listening to music, being outdoors, the beach, smoking weed
+
+**Dislikes:** Karens, his job, competitive games, PvP games
