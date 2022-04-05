@@ -1,8 +1,18 @@
 ## Description
 Mobility is a...
 
-## Design Pillars
-1. 
+## Controls and Mechanics
+W = forwards
+
+S = backwards
+
+A = strafe left
+
+D = strafe right
+
+Mouse = camera
+
+RMB = fire bounce pad gun
 
 ## Game Features
 ### Menus
