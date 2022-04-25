@@ -19,10 +19,11 @@
 
 # Interface
 ### Menus
-* Main menu
-* Level select menu
-* Controls menu
+* Main Menu
+* Level Select Menu
+* Controls Menu
 * Options Menu
+* Pause Menu
 
 ### Onscreen UI
 * Timer
