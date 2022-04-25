@@ -4,6 +4,7 @@
 * Bounce pads
 
 ### Boosts
+* Speed Boost
 
 ### Hazards and Obstacles
 * Slime
