@@ -1,1 +1,41 @@
-tech page
+_**Coding Standards**_
+
+
+***
+
+
+Pascal Case will be used for functions, methods and classes 
+
+**For Example**
+* void SpeedBoost()
+* MovePlayer()
+
+Camel Case will be used for variable naming
+
+**For Example**
+* public bool isGorunded
+* public float moveSpeed
+
+
+***
+
+
+
+Commenting the code will follow these conventions:
+* Always start the comment the line bellow the corresponding code
+* Proper punctuation within the code where acceptable ("doesn't", "aren't", "moveSpeed")
+* No capital letters to start the comment
+* No space between the // and the start of he comment
+* No full stop at the end
+
+
+***
+
+
+
+The names for scripts, prefabs, materials ect in the game project will always follow camel case with a "_" in between words
+
+**For Example**
+* player_Movement
+* bounce_Pad
+* end_Point_Material
