@@ -1,46 +1,78 @@
 ## Description
-Mobility is a...
+Mobility is a high-octane first-person shooter based around finishing levels as quickly as possible. It features first-person parkour movement inspired by games such as Titanfall (2014) and Mirror's Edge(2009). The difference is the player has a **bounce pad gun**, which when shot fires a bounce pad the player can use to reach greater heights. Each level is a puzzle filled that the player has to find the best solution (i.e route) in order to complete it as quickly as possible.
 
 ## Controls and Mechanics
-W = forwards
+W = Forwards
 
-S = backwards
+S = Backwards
 
-A = strafe left
+A = Strafe left
 
-D = strafe right
+D = Strafe right
 
-Mouse = aim gun and move camera
+Mouse = Aim gun and move camera
 
-LMB = fire bounce pad gun
+LMB = Fire bounce pad gun
+
+Space = Jump
+
+Left Shift = Slide
+
+ESC = Pause game
 
 ## Game Features
 ### Menus
 **Level Select:**
+Allows the player to specifically select a level. They will be shown at the menu screen what their best time for the levels are.
 
 **Controls:**
+Tells the player the controls of the game.
 
-**Settings:**
+**Options:**
+Allows the player to adjust settings, such as music volume and camera sensitivity.
 
 **Scoreboard:**
+Displays the players 5 quickest times for each level.
 
 **Exit:**
+Quits the game.
 
 ***
 
 ### Main Game Features
 **Bounce pad gun:**
+As mentioned earlier, the player is equipped with a bounce pad gun that fires out bounce pads when shot. This gun needs to be used strategically, as it has a certain number of bullets per level for the player to use.
 
-**Bounce pads:**
+**Bounce pads:** 
+The bounce pads allow the player to reach bigger heights when interacted with compared to jumping. These can be used to bounce over obstacles, reach new areas or wall run at higher points.
+
+**Wall Running:**
+When the player is in the air and close to a wall, they are able to wall run along that wall and wall jump off of it. This allows for greater speed and further jumps; plus it allows the player to avoid obstacles/enemies and reach new areas/heights
+
+**Enemies:**
+Enemies will populate levels with the goal to slow down the player. They will do this by shooting bullets at the player that temporarily slow the player down. 
 
 **Levels:**
+Each level of Mobility will be extremely distinct from one another. There will be 4 major themes for the levels: Alien Planet, Toy Room, Construction Site and Steampunk. Each will have its' own unique art style and assets, such as platforms, obstacles and enemies, for the player to interact with.
 
 **Timer:**
+The player will be timed throughout the levels, and it is their goal to complete those levels as quickly as possible.
 
 ***
 
 ### Boosts
 
+The main boost within the game will be a speed boost. This will significantly increase the players speed, allowing them to jump/bounce further distances.
+
 ***
 
 ### Hazards and Obstacles
+
+Each level will have hazards/obstacles unique to their level setting. The hazards will either be deadly or they will slow the player down. If the player touches a deadly obstacle, they instantly die and have to restart the level. If the player touches a hazard the slows the player down, their movement speed will be hampered as long as their touching it.
+
+Hazard Examples:
+* Alien Planet: Slime (slows player down)
+* Toy Room: Gum (slows player down)
+* Construction Site: Spikes/Nails (kills player), cement (slows player down)
+* Steampunk: 
+ 
