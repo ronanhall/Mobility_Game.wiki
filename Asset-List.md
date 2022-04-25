@@ -22,8 +22,10 @@
 * Main menu
 * Level select menu
 * Controls menu
-* Settings Menu
+* Options Menu
 
 ### Onscreen UI
 * Timer
 * Bounce pad gun ammo
+* Best time for that level
+* Crosshair
