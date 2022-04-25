@@ -1,5 +1,5 @@
-_**Coding Standards**_
 
+# _**Coding Standards**_
 
 ***
 
@@ -19,7 +19,7 @@ Camel Case will be used for variable naming
 
 ***
 
-
+# _**Commenting**_
 
 Commenting the code will follow these conventions:
 * Always start the comment the line bellow the corresponding code
@@ -31,7 +31,7 @@ Commenting the code will follow these conventions:
 
 ***
 
-
+# _**Project Asset Naming**_
 
 The names for scripts, prefabs, materials ect in the game project will always follow camel case with a "_" in between words
 
