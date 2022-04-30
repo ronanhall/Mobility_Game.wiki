@@ -13,6 +13,26 @@
 ### Alien Planet
 ### Toy Room
 ### Construction Site
+*Park bench 
+*Wooden box
+*Cargo tarp
+*Tool case
+*Chain link fence
+*Crate
+*Trolley (2 types)
+*Step ladder
+*Gas tank 
+*Street lamp
+*Road blocks (2 types)
+*Road sign
+*Shelf
+*Traffic cone
+*Wheelbarrow
+*Cement mixer
+*Skip bin
+*Trash can
+
+
 ### Steampunk
 
 # Animations
