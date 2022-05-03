@@ -39,3 +39,10 @@ The names for scripts, prefabs, materials ect in the game project will always fo
 * player_Movement
 * bounce_Pad
 * end_Point_Material
+
+
+***
+
+# **_File Formats_**
+
+3D game assets should be exported as .fbx files to be imported into Unity.
