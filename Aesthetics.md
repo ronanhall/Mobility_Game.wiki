@@ -2,7 +2,7 @@
 
 # Level Aesthetics
 ### Alien Planet
-### Toy Room
+### Room
 ### Construction Site
 ### Steampunk
 
