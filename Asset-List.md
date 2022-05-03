@@ -23,6 +23,15 @@
 
 
 ### Toy Room
+* Pencil
+* Gift box (2 types)
+* Water Bottle
+* Book
+* Bucket
+* Trash bin
+* Table
+* Ruler
+* Eraser
 ### Construction Site
 * Park bench 
 * Wooden box
