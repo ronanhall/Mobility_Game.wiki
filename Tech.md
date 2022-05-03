@@ -25,7 +25,7 @@ Commenting the code will follow these conventions:
 * Always start the comment the line bellow the corresponding code
 * Proper punctuation within the code where acceptable ("doesn't", "aren't", "moveSpeed")
 * No capital letters to start the comment
-* No space between the // and the start of he comment
+* No space between the // and the start of the comment
 * No full stop at the end
 
 
