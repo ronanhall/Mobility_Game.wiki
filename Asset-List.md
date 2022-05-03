@@ -22,7 +22,7 @@
 * Geode
 
 
-### Toy Room
+### Room
 * Pencil
 * Gift box (2 types)
 * Water Bottle
