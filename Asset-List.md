@@ -15,6 +15,13 @@
 
 # Level Assets
 ### Alien Planet
+* Floating Island Chunks (4 Types)
+* Crystal Formation
+* Alien Trees (4 Types)
+* Purple Goo (Multiple Sizes)
+* Geode
+
+
 ### Toy Room
 ### Construction Site
 * Park bench 
