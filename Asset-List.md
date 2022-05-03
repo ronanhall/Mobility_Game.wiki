@@ -55,3 +55,4 @@
 * Bounce pad gun ammo
 * Best time for that level
 * Crosshair
+* Speedometer (km/h)
