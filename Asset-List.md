@@ -7,7 +7,11 @@
 * Speed Boost
 
 ### Hazards and Obstacles
-* Slime
+* Slime (Movement Hazard)
+* Lava (Death Hazard)
+
+### Enemies
+* Turret Enemy 
 
 # Level Assets
 ### Alien Planet
