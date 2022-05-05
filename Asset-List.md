@@ -4,34 +4,34 @@
 * Bounce pads
 
 ### Boosts
-* Speed Boost
+* Speed boost
 
 ### Hazards and Obstacles
-* Slime (Movement Hazard)
-* Lava (Death Hazard)
+* Slime (movement hazard)
+* Lava (death hazard)
 
 ### Enemies
-* Turret Enemy 
+* Turret enemy 
 
 # Level Assets
 ### Alien Planet
-* Floating Island Chunks (4 Types)
-* Crystal Formation
-* Alien Trees (4 Types)
-* Purple Goo (Multiple Sizes)
+* Floating island chunks (4 types)
+* Crystal formation
+* Alien trees (4 types)
+* Purple goo (multiple sizes)
 * Geode
-
 
 ### Room
 * Pencil
 * Gift box (2 types)
-* Water Bottle
+* Water bottle
 * Book
 * Bucket
 * Trash bin
 * Table
 * Ruler
 * Eraser
+
 ### Construction Site
 * Park bench 
 * Wooden box
@@ -52,23 +52,26 @@
 * Skip bin
 * Trash can
 
-
 ### Steampunk
+* Boiler
+* Bookcase
+* Floating platform
+* Wall with pipes
 
 # Animations
 * Bounce pad activation
 
 # Interface
 ### Menus
-* Main Menu
-* Level Select Menu
-* Leaderboard Menu
-* Controls Menu
-* Options Menu
-* Pause Menu
+* Main menu
+* Level select menu
+* Leaderboard menu
+* Controls menu
+* Options menu
+* Pause menu
 
 ### Onscreen UI
-* Score Counter
+* Score counter
 * Best score for that level
 * Crosshair
 * Speedometer (km/h)
