@@ -72,7 +72,7 @@ Each level will have hazards/obstacles unique to their level setting. The hazard
 
 Hazard Examples:
 * Alien Planet: Slime (slows player down)
-* Toy Room: Gum (slows player down)
+* Room: Gum (slows player down), Boxes (obstacle)
 * Construction Site: Spikes/Nails (kills player), cement (slows player down)
 * Steampunk: 
  
