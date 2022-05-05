@@ -62,13 +62,13 @@
 ### Menus
 * Main Menu
 * Level Select Menu
+* Leaderboard Menu
 * Controls Menu
 * Options Menu
 * Pause Menu
 
 ### Onscreen UI
-* Timer
-* Bounce pad gun ammo
-* Best time for that level
+* Score Counter
+* Best score for that level
 * Crosshair
 * Speedometer (km/h)
