@@ -7,7 +7,7 @@
 
 1. **Strategize with boosts:** Boosts such as speed ups, shields, and greater jumping power will be implemented across the map in which players can choose to collect or not collect to help them complete the level with the fastest time.
 
-1. **Compete with other players:** The score players attain when completing a level will be recorded and sent to a leader board, where they can compare their scores with themselves or with other people. The lower the score, the higher they rank (like golf)
+1. **Compete with other players:** The score players attain when completing a level will be recorded and sent to a leader board, where they can compare their scores with themselves or with other people. The lower the score, the higher they rank (like golf).
 
 1. **Different dimensions:** Levels will be designed according to certain themes and locations where the player will be teleported to at the end of each stage.
 
