@@ -55,8 +55,8 @@ Enemies will populate levels with the goal to slow down the player. They will do
 **Levels:**
 Each level of Mobility will be extremely distinct from one another. There will be 4 major themes for the levels: Alien Planet, Toy Room, Construction Site and Steampunk. Each will have its' own unique art style and assets, such as platforms, obstacles and enemies, for the player to interact with.
 
-**Timer:**
-The player will be timed throughout the levels, and it is their goal to complete those levels as quickly as possible.
+**Score:**
+The player will be scored throughout the level, with their score increasing every second. The aim of the game is to finish the level as quickly as possible, meaning the lower they score, the quicker they have gone. This means the player will aim to have the lowest score possible, similar to a game of golf.
 
 ***
 
