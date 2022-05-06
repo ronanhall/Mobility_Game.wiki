@@ -2,6 +2,8 @@
 ## Menus and Other UI
 
 ## Main Game Assets
+Bounce Gun
+- The bounce gun allows the player to traverse the map quickly, the stylized design depicts a funnel that the bounce pads load into before they are ready to fire into the world. The glowing blue power can be seen behind windows along the gun.
 
 ## Levels
 ### Alien Planet
