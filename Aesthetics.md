@@ -3,6 +3,7 @@ _Mobility_ is set in a bright science lab-like environment with simple, geometri
 
 # Level Aesthetics
 ### Alien Planet
+The Alien Planet aesthetics are based on a chaotic, 90s sci-fi style, alien world with large chunks of floating islands, held in a state of antigravity from some past destruction exposing the natural power of the alien crystals which are infused with most of the planets life. Some hints to this event can be spotted around and while no life is currently around, there seems to be signs that nature is regrowing. 
 ### Room
 ### Construction Site
 
