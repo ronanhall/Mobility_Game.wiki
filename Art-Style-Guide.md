@@ -11,6 +11,15 @@ The Alien Planet takes the sci-fi alien style of glowing purple world unfamiliar
 Grass
 - #440074
 
+Trees
+- #A65FD3
+
+Crystals
+- #A400E7
+
+Stone
+- #5D5D5D
+
 ### Toy Room
 ### Construction Site
 ### Steampunk
