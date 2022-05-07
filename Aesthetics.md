@@ -6,6 +6,7 @@ _Mobility_ is set in a bright science lab-like environment with simple, geometri
 The Alien Planet aesthetics are based on a chaotic, 90s sci-fi style, alien world with large chunks of floating islands, held in a state of antigravity from some past destruction exposing the natural power of the alien crystals which are infused with most of the planets life. Some hints to this event can be spotted around and while no life is currently around, there seems to be signs that nature is regrowing. 
 ### Room
 ### Construction Site
+The Construction site level is based off a stereotypical city construction site. A chain link fence surrounds the whole level and street artifacts like benches, street lamps, road signs and bins dot the roads that run through and around the construction site. The majority of the level is played on the ground and inside a multi level building in the midst of construction. 
 
 ### Steampunk
 Designs are inspired by the steampunk aesthetic, which incorporates technology and 19th-century fashion and architecture. Visually, the steampunk levels serve as a historical contrast to the more modern themes of the other levels featured in the game.
