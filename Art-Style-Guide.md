@@ -22,6 +22,8 @@ Stone
 
 ### Toy Room
 ### Construction Site
+This level is mainly various shades of orange and grey. This level is mostly vertical as the player will climb up a building in construction to reach the end goal. Blue particle effects will show where electricity obstacles are that players shouldn't touch. Large objects such as skip bins and fences will block pathways so that the player knows where to go.  
+
 ### Steampunk
 
 # Moodboards
