@@ -24,7 +24,7 @@ The Alien Planet takes the sci-fi alien style of glowing purple world unfamiliar
 
 ![Stone](https://user-images.githubusercontent.com/101612999/167253326-f501866d-d69b-4995-9df8-864274758c86.jpg)
 
-### Toy Room
+### Room
 
 The colour of the room level will be colourful. So players will see that each object will have red, green, blue, and brown colours.
 
