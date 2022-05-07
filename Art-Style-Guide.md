@@ -8,23 +8,45 @@
 ### Alien Planet
 The Alien Planet takes the sci-fi alien style of glowing purple world unfamiliar to our own giving it an instantly different feel to the other level types. The purple transparancy on the crystaline structures on the trees and the underside of the islands is a deeper purple than the grass and trees so that the entire level doesn't blend into itself. 
 
-Grass
-- #440074
+**Grass**
 
-Trees
-- #A65FD3
+![Grass](https://user-images.githubusercontent.com/101612999/167253285-6bfb2b0c-4d0c-4d58-8232-dfa6abc7e339.jpg)
 
-Crystals
-- #A400E7
+**Trees**
 
-Stone
-- #5D5D5D
+![Trees](https://user-images.githubusercontent.com/101612999/167253296-7becbbc8-3e3a-4f47-aa43-150cf77593e8.jpg)
+
+**Crystals**
+
+![Crystals](https://user-images.githubusercontent.com/101612999/167253322-e215cb2a-c544-47d8-95d0-d635eef5038c.jpg)
+
+**Stone**
+
+![Stone](https://user-images.githubusercontent.com/101612999/167253326-f501866d-d69b-4995-9df8-864274758c86.jpg)
 
 ### Toy Room
+
 ### Construction Site
 This level is mainly various shades of orange and grey. This level is mostly vertical as the player will climb up a building in construction to reach the end goal. Blue particle effects will show where electricity obstacles are that players shouldn't touch. Large objects such as skip bins and fences will block pathways so that the player knows where to go.  
 
 ### Steampunk
+These levels consist of mainly darker colours from materials typically used in the steampunk aesthetic, such as wood and various metals.
+
+**Wood**
+
+![Wood](https://user-images.githubusercontent.com/101612999/167253221-007ce7f9-48ad-4326-be5f-b18e39661240.jpg)
+
+**Gold**
+
+![Gold](https://user-images.githubusercontent.com/101612999/167253226-d9d104ea-7fb5-4728-8ad6-722419a17810.jpg)
+
+**Metal**
+
+![Metal](https://user-images.githubusercontent.com/101612999/167253230-0e3fb5d2-2a23-4560-ba00-1dac7bfef2a3.jpg)
+
+**Brick**
+
+![Brick](https://user-images.githubusercontent.com/101612999/167253233-f85a8aa8-df22-4b83-b1c3-bff46791b0c7.jpg)
 
 # Moodboards
 ### Alien Planet
