@@ -1,5 +1,12 @@
 # Colour Palettes
 ## Menus and Other UI
+**Menu Background**
+
+![Menu Background](https://user-images.githubusercontent.com/101612999/167301009-db7e057a-c692-4925-a362-5a69b9c43e83.jpg)
+
+**Text**
+
+![Text](https://user-images.githubusercontent.com/101612999/167301011-b1f7209f-9f99-4925-b45d-fb8224b918d7.jpg)
 
 ## Main Game Assets
 
