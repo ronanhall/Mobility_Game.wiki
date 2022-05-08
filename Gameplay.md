@@ -20,10 +20,6 @@ Left shift = Slide
 
 ESC = Pause game
 
-## Gameplay Flow
-The player starts at the main menu, with relaxing/chill music playing. The player is free to start playing the game in chronological order or choose a specific level to play. A leaderboard menu is present, allowing the player to view the top 5 world-wide scores for each level. They can also view the games controls, and tweak the game elements such as volume, resolution and camera sensitivity. Once the player hits play or chooses a level, they are dropped straight in. 
-
-Once the player is in a level, the music changes significantly, with it becoming fast-paced and up-tempo. The player's goal is to finish each level as quickly as they can and getting the lowest score possible. Each level is a unique puzzle, with the player having to figure out the optimum route. The player will be equipped with a bounce pad gun in which they will have to keep track of its ammo: if they use too many bounce pads or put some in the wrong place, they will not be able to finish the level. Each level will also include boosts that will assist the player in completing the level and enemies, hazards, and obstacles that will stand in their way. All of these features add to the puzzle element of _Mobility_, and to the player experience of finding the best route through the level.
 
 ## Gameplay Feel
 _Mobility_ is all about traversing complex levels using their movement abilities as quickly as possible. The levels will feature wall-running and wall-jumping throughout, as well as sections where they are flying through the air. This will give the player the feeling of going extremely fast, with the music adding to that feeling. It is similar to _Titanfall 2_'s Gauntlet run, with the player aiming to complete the level as quickly as possible.
