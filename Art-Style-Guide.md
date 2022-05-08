@@ -28,7 +28,7 @@ The Alien Planet takes the sci-fi alien style of glowing purple world unfamiliar
 
 ### Room
 
-The colour of the room level will be colourful. So players will see that each object will have red, green, blue, and brown colours.
+The colour of the room level will be colourful. So players will see that each object will have red, yellow, blue, and brown colours.
 
 **Red**
 
