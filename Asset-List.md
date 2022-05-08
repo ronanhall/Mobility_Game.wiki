@@ -67,16 +67,17 @@
 
 # Interface
 ### Menus
-* Main menu
-* Level select menu
-* Leaderboard menu
-* Controls menu
-* Options menu
-* Pause menu
+* Main Menu: Allows the player to play the game and access all the other menus.
+* Level select Menu: Allows the player to specifically select a level to play.
+* Leaderboard Menu: Displays the worldwide top 5 scores for each specific level.
+* Controls Menu: Tells the player about the controls of the game.
+* Options Menu: Allows the player to change options such as volume, resolution and sensitivity. 
+* Pause Menu: Pops up when the player is playing the game and presses "esc." This allows the player to pause the game, and then either resume it, restart the level, go back to the main menu or quit the game.
+* Score Submit Menu: Pops up once the player has completed a level. This allows the player to submit their score for the level to the online leaderboard of the game using LootLocker.
 
 ### Onscreen UI
-* Score counter
-* Best score for that level
-* Crosshair
-* Speedometer (km/h)
-* Ammo Counter
+* Score counter: Increases in certain increments per second. The lower the players score, the better they have done.
+* Best score for that level: Displays the players fastest time for that level.
+* Crosshair: Guide for where the bounce-pad gun will shoot.
+* Speedometer (km/h): Displays how fast the player is going in km/h.
+* Ammo Counter: Displays the amount of ammo the player has for that level. If it reaches 0, the player can't shoot
