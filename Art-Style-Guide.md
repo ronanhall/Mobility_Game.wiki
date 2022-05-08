@@ -24,12 +24,26 @@ The Alien Planet takes the sci-fi alien style of glowing purple world unfamiliar
 
 ![Stone](https://user-images.githubusercontent.com/101612999/167253326-f501866d-d69b-4995-9df8-864274758c86.jpg)
 
+***
+
 ### Room
 
 The colour of the room level will be colourful. So players will see that each object will have red, green, blue, and brown colours.
 
+***
+
 ### Construction Site
 This level is mainly various shades of orange and grey. This level is mostly vertical as the player will climb up a building in construction to reach the end goal. Blue particle effects will show where electricity obstacles are that players shouldn't touch. Large objects such as skip bins and fences will block pathways so that the player knows where to go.  
+
+**Grey**
+
+![Grey](https://user-images.githubusercontent.com/101612999/167294465-94d88765-06cb-410c-9d6c-1db28e0f1df9.jpg)
+
+**Orange**
+
+![Orange](https://user-images.githubusercontent.com/101612999/167294474-307f71c1-11cc-44d3-986f-183a128cedb3.jpg)
+
+***
 
 ### Steampunk
 These levels consist of mainly darker colours from materials typically used in the steampunk aesthetic, such as wood and various metals.
