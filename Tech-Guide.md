@@ -33,13 +33,21 @@ Commenting the code will follow these conventions:
 
 # _**Project Asset Naming**_
 
-The names for scripts, prefabs, materials ect in the game project will always follow camel case with a "_" in between words
+## Assets
+The naming convention for scripts, prefabs, materials ect. in the assets of the game project will always follow camel case with a "_" in between words
 
 **For Example**
 * player_Movement
 * bounce_Pad
 * end_Point_Material
 
+## Hierarchy
+The naming convention for objects within Unity's hierarchy will follow normal grammatical standards.
+
+**For Example**
+* Light
+* Level Environment
+* World UI
 
 ***
 
