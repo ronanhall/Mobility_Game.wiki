@@ -79,3 +79,4 @@
 * Best score for that level
 * Crosshair
 * Speedometer (km/h)
+* Ammo Counter
