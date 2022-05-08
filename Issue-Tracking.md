@@ -15,16 +15,16 @@ Steps to reproduce the behavior:
 3. Scroll down to '....'
 4. See error
 
-**Expected behavior**
+**Expected behavior:**
 A clear and concise description of what you expected to happen.
 
-**Screenshots**
+**Screenshots:**
 If applicable, add screenshots to help explain your problem.
 
 **Desktop System (please complete the following information):**
 - OS: [e.g. Windows10, Windows8.1, MacOSX]
 
-**Additional context**
+**Additional context:**
 Add any other context about the problem here.
 
 ```
