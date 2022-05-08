@@ -10,7 +10,7 @@ Pascal Case will be used for functions, methods and classes
 * void SpeedBoost()
 * MovePlayer()
 
-Camel Case will be used for variable naming
+Camel Case will be used for variable naming, and variables will always be declared at the top of the page
 
 **For Example**
 * public bool isGorunded
