@@ -12,4 +12,8 @@ The sounds we need for in game assets are:
 
 # _**Music**_
 
-The music for Mobility in game should be high tempo, fast paced music to increase the sense of urgency within the player. It should make them feel like they are going extremely fast and make them want to keep up this speed. The music for the menus shouldn't be as intense: they will offer a reprieve for the player in between the high intensity in game music
+**Main Menu Music**
+The music that will be present in the games menus will be chill, low tempo music. It will offer the player a reprieve from the high intensity music present throughout the levels.
+
+**Level Music**
+The music for Mobility in the levels should be high tempo, fast paced music to increase the sense of urgency within the player. It should make them feel like they are going extremely fast and make them want to keep up this speed. 
