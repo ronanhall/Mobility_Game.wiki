@@ -1,5 +1,5 @@
 ## Description
-Mobility is a high-octane first-person shooter based around finishing levels as quickly as possible. It features first-person parkour movement inspired by games such as Titanfall (2014) and Mirror's Edge(2009). The difference is the player has a **bounce pad gun**, which when shot fires a bounce pad the player can use to reach greater heights. Each level is a puzzle filled that the player has to find the best solution (i.e route) in order to complete it as quickly as possible.
+_Mobility_ is a high-octane first-person shooter based around finishing levels as quickly as possible. It features first-person parkour movement inspired by games such as _Titanfall_ (2014) and _Mirror's Edge_ (2009). The difference is the player has a **bounce pad gun**, which when shot fires a bounce pad that the player can use to reach greater heights. Each level is puzzle-filled where the player has to find the best solution (i.e route) in order to complete it as quickly as possible.
 
 ## Controls and Mechanics
 W = Forwards
@@ -16,20 +16,22 @@ LMB = Fire bounce pad gun
 
 Space = Jump
 
-Left Shift = Slide
+Left shift = Slide
 
 ESC = Pause game
 
 ## Gameplay Flow
-The player starts at the main menu, with relaxing/chill music playing. The player is free to start playing the game in chronological order or choose a specific level to play. A leaderboard menu is present, allowing the player to view the top 5 world-wide scores for each level. They can also view the games controls, and tweak the game elements such as volume, resolution and camera sensitivity. Once the player hits play or chooses a level, they are dropped straight in. The music changes significantly, with it becoming fast-paced and up-tempo. The players goal is to finish each level as quickly as they can and getting the lowest score possible. Each level is a unique puzzle, with the player having to figure out the optimum route. They will also have to keep track of their ammo: if they use to many bounce pads or put some in the wrong place, they will not finish the level. This adds to the puzzle element, and to the player experience of finding the best route through the level.
+The player starts at the main menu, with relaxing/chill music playing. The player is free to start playing the game in chronological order or choose a specific level to play. A leaderboard menu is present, allowing the player to view the top 5 world-wide scores for each level. They can also view the games controls, and tweak the game elements such as volume, resolution and camera sensitivity. Once the player hits play or chooses a level, they are dropped straight in. 
+
+Once the player is in a level, the music changes significantly, with it becoming fast-paced and up-tempo. The player's goal is to finish each level as quickly as they can and getting the lowest score possible. Each level is a unique puzzle, with the player having to figure out the optimum route. The player will be equipped with a bounce pad gun in which they will have to keep track of its ammo: if they use too many bounce pads or put some in the wrong place, they will not be able to finish the level. Each level will also include boosts that will assist the player in completing the level and enemies, hazards, and obstacles that will stand in their way. All of these features add to the puzzle element of _Mobility_, and to the player experience of finding the best route through the level.
 
 ## Gameplay Feel
-Mobility is all about traversing complex levels using their movement abilities as quickly as possible. The levels will feature wall-running and wall-jumping throughout, as well as sections where they are flying through the air. This will give the player the feeling of going extremely fast, with the music adding to that feeling. It is similar to Titanfall 2's Gauntlet run, with the player aiming to complete the level as quickly as possible.
+_Mobility_ is all about traversing complex levels using their movement abilities as quickly as possible. The levels will feature wall-running and wall-jumping throughout, as well as sections where they are flying through the air. This will give the player the feeling of going extremely fast, with the music adding to that feeling. It is similar to _Titanfall 2_'s Gauntlet run, with the player aiming to complete the level as quickly as possible.
 
 
 ## Game Features
 ### Menus
-**Level Select:**
+**Level select:**
 Allows the player to specifically select a level. They will be shown at the menu screen what their best time for the levels are.
 
 **Leaderboard:**
@@ -53,7 +55,7 @@ As mentioned earlier, the player is equipped with a bounce pad gun that fires ou
 **Bounce pads:** 
 The bounce pads allow the player to reach bigger heights when interacted with compared to jumping. These can be used to bounce over obstacles, reach new areas or wall run at higher points.
 
-**Wall Running:**
+**Wall running:**
 When the player is in the air and close to a wall, they are able to wall run along that wall and wall jump off of it. This allows for greater speed and further jumps; plus it allows the player to avoid obstacles/enemies and reach new areas/heights
 
 **Enemies:**
@@ -79,7 +81,6 @@ Each level will have hazards/obstacles unique to their level setting. The hazard
 
 Hazard Examples:
 * Alien Planet: Slime (slows player down)
-* Room: Gum (slows player down), Boxes (obstacle)
-* Construction Site: Spikes/Nails (kills player-might be hard to see though), cement (slows player down), electricity from wires
-* Steampunk: 
- 
+* Room: Gum (slows player down), boxes (obstacle)
+* Construction Site: Spikes/nails (kills player-might be hard to see though), cement (slows player down), electricity from wires
+* Steampunk: Floating platform (moving obstacle)
