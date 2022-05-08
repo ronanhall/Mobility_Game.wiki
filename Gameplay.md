@@ -23,6 +23,10 @@ ESC = Pause game
 ## Gameplay Flow
 The player starts at the main menu, with relaxing/chill music playing. The player is free to start playing the game in chronological order or choose a specific level to play. A leaderboard menu is present, allowing the player to view the top 5 world-wide scores for each level. They can also view the games controls, and tweak the game elements such as volume, resolution and camera sensitivity. Once the player hits play or chooses a level, they are dropped straight in. The music changes significantly, with it becoming fast-paced and up-tempo. The players goal is to finish each level as quickly as they can and getting the lowest score possible. Each level is a unique puzzle, with the player having to figure out the optimum route. They will also have to keep track of their ammo: if they use to many bounce pads or put some in the wrong place, they will not finish the level. This adds to the puzzle element, and to the player experience of finding the best route through the level.
 
+## Gameplay Feel
+Mobility is all about traversing complex levels using their movement abilities as quickly as possible. The levels will feature wall-running and wall-jumping throughout, as well as sections where they are flying through the air. This will give the player the feeling of going extremely fast, with the music adding to that feeling. It is similar to Titanfall 2's Gauntlet run, with the player aiming to complete the level as quickly as possible.
+
+
 ## Game Features
 ### Menus
 **Level Select:**
