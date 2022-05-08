@@ -11,4 +11,4 @@ Welcome to the Mobility_Game wiki!
 1. [Tech Guide](https://github.com/ronanhall/Mobility_Game/wiki/Tech-Guide)
 1. [Sound](https://github.com/ronanhall/Mobility_Game/wiki/Sound)
 1. [Asset List](https://github.com/ronanhall/Mobility_Game/wiki/Asset-List)
-1. [Testing](https://github.com/ronanhall/Mobility_Game/wiki/Testing
+1. [Testing](https://github.com/ronanhall/Mobility_Game/wiki/Testing)
