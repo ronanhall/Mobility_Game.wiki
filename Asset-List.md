@@ -68,7 +68,7 @@
 # Interface
 ### Menus
 * Main Menu: Allows the player to play the game and access all the other menus.
-* Level select Menu: Allows the player to specifically select a level to play.
+* L Levevel select Menu: Allows the player to specifically select a level to play.
 * Leaderboard Menu: Displays the worldwide top 5 scores for each specific level.
 * Controls Menu: Tells the player about the controls of the game.
 * Options Menu: Allows the player to change options such as volume, resolution and sensitivity. 
