@@ -1,30 +1,26 @@
-### **_Steps To Declare a Bug/Issue_**
-
-**Describe the bug**
-
+# Steps to Declare a Bug/Issue
+### Describe the Bug
 A clear and concise description of what the bug is.
 
-**Version**
-- In which version/build of the game did this happen?
-(your builds should be somehow labelled - possibly just exe name)
+### Version
+In which version/build of the game did this happen? Your builds should be somehow labelled - possibly just .exe name.
 
-**To Reproduce**
-Steps to reproduce the behavior:
+### To Reproduce
+Steps to reproduce the behaviour. For example:
 1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+1. Click on '....'
+1. Scroll down to '....'
+1. See error
 
-**Expected behavior:**
+### Expected Behaviour
 A clear and concise description of what you expected to happen.
 
-**Screenshots:**
+### Screenshots
 If applicable, add screenshots to help explain your problem.
 
-**Desktop System (please complete the following information):**
-- OS: [e.g. Windows10, Windows8.1, MacOSX]
+### Desktop System
+Please complete the following information:
+* OS: [e.g. Windows10, Windows8.1, MacOSX]
 
-**Additional context:**
+### Additional Context
 Add any other context about the problem here.
-
-```
