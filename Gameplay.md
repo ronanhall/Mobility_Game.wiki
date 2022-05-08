@@ -25,14 +25,14 @@ ESC = Pause game
 **Level Select:**
 Allows the player to specifically select a level. They will be shown at the menu screen what their best time for the levels are.
 
+**Leaderboard:**
+Displays the 5 best scores for each level.
+
 **Controls:**
 Tells the player the controls of the game.
 
 **Options:**
 Allows the player to adjust settings, such as music volume and camera sensitivity.
-
-**Leaderboard:**
-Displays the players 5 quickest times for each level.
 
 **Exit:**
 Quits the game.
