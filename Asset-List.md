@@ -28,7 +28,6 @@
 ### Room
 * Pencil
 * Gift box (2 types)
-* Water bottle
 * Book
 * Bucket
 * Trash bin
