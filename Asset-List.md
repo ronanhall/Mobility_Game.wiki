@@ -56,9 +56,23 @@
 * Trash can
 
 ### Steampunk
-* Boiler
-* Bookcase
+* Single boiler (4 variants)
+* Double boiler (4 variants)
+* Boiler with pipe to wall (4 variants)
+* Books (4 variants)
+* Tall bookcase (3 variants)
+* Wide bookcase (3 variants)
+* Cannon (2 variants)
+* Capsule
+* Gold cogs (8 variants)
+* Metal cogs (8 variants)
+* Cube
+* Cup (2 variants)
+* Cylinders (4 variants)
 * Floating platform
+* Table (2 variants)
+* Table with runner (2 variants)
+* Tesla coil
 * Wall with pipes
 
 # Animations
@@ -67,7 +81,7 @@
 # Interface
 ### Menus
 * Main Menu: Allows the player to play the game and access all the other menus.
-* L Levevel select Menu: Allows the player to specifically select a level to play.
+* Level select Menu: Allows the player to specifically select a level to play.
 * Leaderboard Menu: Displays the worldwide top 5 scores for each specific level.
 * Controls Menu: Tells the player about the controls of the game.
 * Options Menu: Allows the player to change options such as volume, resolution and sensitivity. 
