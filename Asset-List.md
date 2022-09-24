@@ -1,9 +1,7 @@
 # Main Game Assets
 ### Player Assets
-* Bounce Gun
-> The bounce gun allows the player to traverse the map quickly, the stylized design depicts a funnel that the bounce pads load into before they are ready to fire into the world. The glowing blue power can be seen behind windows along the gun.
-* Bounce pads
-> Matching with the stylized gun, the bounce pads fire onto the ground as a flat disc that springs up when the player stands on them to show their dome top fired up with a large spring below them. The vibrant red helps them stand out and allow the players to focus on exactly where they landed.
+* **Bounce gun**: The bounce gun allows the player to traverse the map quickly. The stylized design depicts a funnel that the bounce pads load into before they are ready to fire into the world, and the glowing blue power can be seen behind windows along the gun.
+* **Bounce pads**: Matching with the stylized gun, the bounce pads fire onto the ground as a flat disc that springs the player up when they stand on it. 
 
 ### Boosts
 * Speed boost (temporarily increases player speed)
@@ -30,17 +28,24 @@
 * Tree branches (4 types)
 
 ### Toy Room
+* Ball (3 types)
+* Bed
 * Book (3 types)
+* Bookshelf
 * Bucket
+* Chair
+* Coffee mug
 * Cube (3 types)
 * Cup
+* Drawer
 * Eraser
 * Gift box (2 types)
 * Pencil (3 types)
 * Ruler
 * Table
+* Toy truck
 * Toy turret
-* Trash bin
+* Wardrobe
 
 ### Construction Site
 * Apartment complex
@@ -123,21 +128,19 @@
 * Wall with pipes
 
 # Animations
-* Bounce pad activation
 
 # Interface
 ### Menu Screens
-* Main Menu: Allows the player to play the game and access all the other menus.
-* Level Select Menu: Allows the player to specifically select a level to play.
-* Leaderboard Menu: Displays the worldwide top 5 scores for each specific level.
-* Controls Menu: Tells the player about the controls of the game.
-* Options Menu: Allows the player to change options such as volume, resolution and sensitivity. 
-* Pause Menu: Pops up when the player is playing the game and presses "esc." This allows the player to pause the game, and then either resume it, restart the level, go back to the main menu or quit the game.
-* Score Submit Menu: Pops up once the player has completed a level. This allows the player to submit their score for the level to the online leaderboard of the game using LootLocker.
+* **Main menu**: Allows the player to play the game and access all the other menus.
+* **Level select menu**: Allows the player to select a specific level to play.
+* **Leaderboard menu**: Displays the worldwide top 5 scores for each specific level.
+* **Controls menu**: Tells the player about the controls of the game.
+* **Options menu**: Allows the player to change options such as volume, resolution, and sensitivity. 
+* **Pause menu**: Pops up when the player is playing the game and presses "ESC". This allows the player to pause the game, and then either resume it, restart the level, go back to the main menu, or quit the game.
+* **Score submit menu**: Pops up once the player has completed a level. This allows the player to submit their score for the level to the online leaderboard of the game using LootLocker.
 
 ### Onscreen UI
-* Score counter: Increases in certain increments per second. The lower the players score, the better they have done.
-* Best score for that level: Displays the players fastest time for that level.
-* Crosshair: Guide for where the bounce-pad gun will shoot.
-* Speedometer (km/h): Displays how fast the player is going in km/h.
-* Ammo Counter: Displays the amount of ammo the player has for that level. If it reaches 0, the player can't shoot
+* **Crosshair**: Guide for where the bounce-pad gun will shoot.
+* **Speedometer**: Displays how fast the player is going in km/h.
+* **Ammo counter**: Displays the amount of ammo the player has for that level. If it reaches 0, the player can't shoot.
+* **Timer**: Displays the time taken for the player to complete the level.
