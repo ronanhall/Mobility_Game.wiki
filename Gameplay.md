@@ -39,8 +39,11 @@ _Mobility_ is all about traversing complex levels using their movement abilities
 
 ## Game Features
 ### Menus
+**Main menu:**
+The first screen the player sees. Allows the player to access the other menus and to play the game.
+
 **Level select:**
-Allows the player to specifically select a level. They will be shown at the menu screen what their best time for the levels are.
+Allows the player to specifically select a level.
 
 **Leaderboard:**
 Displays the 5 best scores for each level.
@@ -53,6 +56,12 @@ Allows the player to adjust settings, such as music volume and camera sensitivit
 
 **Exit:**
 Quits the game.
+
+**Pause menu:**
+Allows the player to pause the game by pressing ESC.
+
+**Submit score menu:**
+Allows the player to submit their name and score to the level's leaderboard.
 
 ***
 
