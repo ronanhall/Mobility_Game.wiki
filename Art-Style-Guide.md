@@ -1,41 +1,32 @@
 # Colour Palettes
-## Menus and Other UI
-**Menu Background**
+## Main Game
+### Primary Colours
+**Grey**
 
-![Menu Background](https://user-images.githubusercontent.com/101612999/167301009-db7e057a-c692-4925-a362-5a69b9c43e83.jpg)
+**Blue**
 
-**Text**
+**Orange**
 
-![Text](https://user-images.githubusercontent.com/101612999/167301011-b1f7209f-9f99-4925-b45d-fb8224b918d7.jpg)
+### Secondary Colours
+**White**
 
-## Main Game Assets
+![Text](https://user-images.githubusercontent.com/101612999/196231863-45829ef7-3306-441c-b9b7-d614103a962f.jpg)
 
+**Black**
+
+**Red**
+
+**Yellow**
 
 ## Levels
-### Alien Planet
-The Alien Planet takes the sci-fi alien style of glowing purple world unfamiliar to our own giving it an instantly different feel to the other level types. The purple transparancy on the crystaline structures on the trees and the underside of the islands is a deeper purple than the grass and trees so that the entire level doesn't blend into itself. 
+**Floors**
 
-**Grass**
+**Walls**
 
-![Grass](https://user-images.githubusercontent.com/101612999/167253285-6bfb2b0c-4d0c-4d58-8232-dfa6abc7e339.jpg)
+**Slime**
+### Toy Room
 
-**Trees**
-
-![Trees](https://user-images.githubusercontent.com/101612999/167253296-7becbbc8-3e3a-4f47-aa43-150cf77593e8.jpg)
-
-**Crystals**
-
-![Crystals](https://user-images.githubusercontent.com/101612999/167253322-e215cb2a-c544-47d8-95d0-d635eef5038c.jpg)
-
-**Stone**
-
-![Stone](https://user-images.githubusercontent.com/101612999/167253326-f501866d-d69b-4995-9df8-864274758c86.jpg)
-
-***
-
-### Room
-
-The colour of the room level will be colourful. So players will see that each object will have red, yellow, blue, and brown colours.
+The colour of the Toy Room level will be colourful. Players will see that each object will have red, yellow, blue, and brown colours.
 
 **Red**
 
@@ -87,10 +78,28 @@ These levels consist of mainly darker colours from materials typically used in t
 
 ![Brick](https://user-images.githubusercontent.com/101612999/167253233-f85a8aa8-df22-4b83-b1c3-bff46791b0c7.jpg)
 
-# Moodboards
-### Alien Planet
-![image](https://user-images.githubusercontent.com/101612999/161662019-ecbc426d-bd09-4abe-bacc-3f8398c58d47.png)
+***
 
+### Alien Planet
+The Alien Planet takes the sci-fi alien style of glowing purple world unfamiliar to our own giving it an instantly different feel to the other level types. The purple transparancy on the crystaline structures on the trees and the underside of the islands is a deeper purple than the grass and trees so that the entire level doesn't blend into itself. 
+
+**Grass**
+
+![Grass](https://user-images.githubusercontent.com/101612999/167253285-6bfb2b0c-4d0c-4d58-8232-dfa6abc7e339.jpg)
+
+**Trees**
+
+![Trees](https://user-images.githubusercontent.com/101612999/167253296-7becbbc8-3e3a-4f47-aa43-150cf77593e8.jpg)
+
+**Crystals**
+
+![Crystals](https://user-images.githubusercontent.com/101612999/167253322-e215cb2a-c544-47d8-95d0-d635eef5038c.jpg)
+
+**Stone**
+
+![Stone](https://user-images.githubusercontent.com/101612999/167253326-f501866d-d69b-4995-9df8-864274758c86.jpg)
+
+# Moodboards
 ### Toy Room
 ![image](https://user-images.githubusercontent.com/101612999/161662289-4ddb1f84-9993-4a1e-a27d-0bde5ea62584.png)
 
@@ -102,4 +111,5 @@ These levels consist of mainly darker colours from materials typically used in t
 ### Steampunk
 ![Moodboard](https://user-images.githubusercontent.com/101612999/164985719-f491aa29-bdba-4d99-8e1c-06be53899594.png)
 
-# Concept Art
+### Alien Planet
+![image](https://user-images.githubusercontent.com/101612999/161662019-ecbc426d-bd09-4abe-bacc-3f8398c58d47.png)
