@@ -47,7 +47,7 @@ The colour of the Toy Room level will be colourful. Players will see that each o
 ***
 
 ### Construction Site
-This level is mainly various shades of orange and grey. This level is mostly vertical as the player will climb up a building in construction to reach the end goal. Blue particle effects will show where electricity obstacles are that players shouldn't touch. Large objects such as skip bins and fences will block pathways so that the player knows where to go.  
+This level mainly follows the aesthetic of the lab, with white walls and blue floors. There will be sections that house standard lab assets and others that have construction site equipment. Steel beams, crates, trolleys, wooden boards, traffic cones, road blocks, cranes, skip bins and other objects found in construction site will decorate the level and help guide players. other assets found in urban streets can also be found such as street lamps. the assets themselves are mostly orange, grey and brown to represent wood, metal and the orange plastic typically used in safety hazard warnings.  
 
 **Grey**
 
