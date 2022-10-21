@@ -6,7 +6,7 @@ _Mobility_ is set in a bright science lab-like environment with simple, geometri
 The Toy Room is an interesting level. The most special thing about it is that players will play in an oversized room. The design idea for the room is Andy's room from _Toy Story_ (1995), and the game _The Mean Greens: Plastic Warfare_ (2015). The most important thing here is to not fall off the table, otherwise the player will die immediately.
 
 ### Construction Site
-The Construction Site level is based off a stereotypical city construction site. A chain link fence surrounds the whole level and street artefacts like benches, street lamps, road signs, and bins dot the roads that run through and around the construction site. The majority of the level is played on the ground and inside a multi level building in the midst of construction. 
+The Construction Site level has many objects such as: crates, painting equipment and trolleys around the lab. Chain link fences and cranes float around and between the broken apart lab sections providing ways of getting through the debris to the end of the level.
 
 ### Steampunk
 The level designs are inspired by the steampunk aesthetic, which incorporates technology and 19th-century fashion and architecture. Visually, the Steampunk level serves as a historical contrast to the more modern themes of the other levels featured in the game.
