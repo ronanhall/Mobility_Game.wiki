@@ -2,6 +2,10 @@
 ### Player Assets
 * **Bounce gun**: The bounce gun allows the player to traverse the map quickly. The stylized design depicts a funnel that the bounce pads load into before they are ready to fire into the world, and the glowing blue power can be seen behind windows along the gun.
 * **Bounce pads**: Matching with the stylized gun, the bounce pads fire onto the ground as a flat disc that springs the player up when they stand on it. 
+![Bounce Gun left quarter](https://user-images.githubusercontent.com/101627340/197105663-09da0086-b73e-4f16-9223-3be54fe45561.png)
+
+![Bounce Pad top angle](https://user-images.githubusercontent.com/101627340/197105673-00218bc3-c5ad-4969-9105-2f69524d4251.png)
+
 
 ### Boosts
 * Speed boost (temporarily increases player speed)
@@ -10,6 +14,10 @@
 * Slime (slows player movement)
 * Stationary turret enemy (slows player movement)
 * Moving turret enemy (slows player movement)
+
+![Turret angled](https://user-images.githubusercontent.com/101627340/197105708-d3b0e509-96a0-4fce-8684-10e1b04e8b17.png)
+![slimes](https://user-images.githubusercontent.com/101627340/197105726-5483b6a2-b591-4fb5-8ecd-b4e7c968ed33.JPG)
+
 
 # Level Assets
 ### Alien Planet
