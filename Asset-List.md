@@ -20,6 +20,50 @@
 
 
 # Level Assets
+### Science Lab
+* Basic pipette
+* Beaker (empty and filled)
+* Book
+* bottle stopper ( also made for test tubes and flasks)
+* Brown bottles (2 types, both labelled and unlabeled)
+* Bunsen burner (with 3 types of tubing)
+* Clamp
+* Clock
+* Conical flask (empty and filled)
+* Dissection kit (open and closed)
+* Fume hood
+* Gas tap (2 types)
+* Gauze mat
+* Glass stirring rod
+* lab door (2 types)
+* lab tray
+* Laptop
+* measuring cylinder ( filled and empty) 
+* petri dish
+* Plain bench (3 types)
+* Bench with sink (3 types)
+* Rebar (straight and dented)
+* ring stand
+* stool
+* test tube (filled and empty)
+* Test tube stand 
+* Thermometer 
+* Tissue box
+* Tongs 
+* Tripod
+* Tub
+* Wall cabinet 
+* Wall shelf (2 types)
+* Watch glass
+* White board (wall mounted and wheeled)
+* White board eraser
+* White board magnet
+* White board marker (2 types)
+
+![lab models](https://user-images.githubusercontent.com/101627340/197108836-d54290f3-4e09-4e5d-b93b-737431c19041.JPG)
+
+
+
 ### Alien Planet
 * Crystal formation
 * Floating island chunks (4 types)
