@@ -62,6 +62,27 @@
 
 ![lab models](https://user-images.githubusercontent.com/101627340/197108836-d54290f3-4e09-4e5d-b93b-737431c19041.JPG)
 
+### Office
+* Arm chair (2 types)
+* Ceiling light
+* Chair
+* Coffee table
+* Computer 
+* Couch (2 types)
+* Desk
+* Door ( single and door frame)
+* Doughnuts (single, iced, plated, in box)
+* Floor Lamp
+* Mug (filled and empty)
+* Painting 
+* Paper tray 
+* Photo frame
+* Plate (and saucer)
+* Tea cup (empty and filled)
+* Wheelie chair (4 types) 
+
+![office models](https://user-images.githubusercontent.com/101627340/197472136-73bfa58a-6a34-4a9e-bcc4-d6c7ab9ad029.png)
+
 
 
 ### Alien Planet
