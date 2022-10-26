@@ -20,12 +20,14 @@
 
 ## Levels
 **Floors**
+
 ![Colour Palette Navy](https://user-images.githubusercontent.com/101627340/197950814-dc542ace-6beb-4417-9fd1-7e3792bf43f4.png)
 
 **Walls**
 
 
 **Slime**
+
 ![Colour Palette green](https://user-images.githubusercontent.com/101627340/197950841-9523a800-bc05-426a-9b09-0ab2e2521f7a.png)
 
 
