@@ -3,7 +3,13 @@
 ### Primary Colours
 **Grey**
 
+![Colour Palette grey](https://user-images.githubusercontent.com/101627340/197953309-4e383412-cb84-423d-ad72-bf1affb92648.png)
+
+
 **Blue**
+
+![Colour Palette blue](https://user-images.githubusercontent.com/101627340/197953295-64271f81-dc66-4182-ae11-fb9b2b74c59d.png)
+
 
 **Orange**
 
