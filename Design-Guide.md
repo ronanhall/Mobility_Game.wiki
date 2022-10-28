@@ -1,4 +1,10 @@
-## Genre
+## Genres
+* First-person shooter (FPS)
+* Racing
+* Competitive
+* Casual
+* Speedrunning
+* Sci-fi
 
 ## Design Pillars
 1. **Fast-Paced speed running:** The aim of the game is for the player to get from point A to point B as fast as they can. There will be boosts to help them along the way and obstacles that will slow them down.
