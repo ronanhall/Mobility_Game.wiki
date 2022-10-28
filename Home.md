@@ -1,12 +1,11 @@
 Welcome to the Mobility_Game wiki!
-
-![Mobility Cover](https://user-images.githubusercontent.com/68893275/167296156-a00d86c1-15e1-4db3-9df1-cb18b266449e.png)
-
+![Mobility Main Menu](https://user-images.githubusercontent.com/101612999/198686047-0ee77428-784a-43e0-ba67-6dfcaa1c0416.jpg)
 
 # Contents
 1. [Gameplay](https://github.com/ronanhall/Mobility_Game/wiki/Gameplay)
 1. [Design Guide](https://github.com/ronanhall/Mobility_Game/wiki/Design-Guide)
-1. [Art Style Guide](https://github.com/ronanhall/Mobility_Game/wiki/Art-Style-Guide)
+1. [Style Guide](https://github.com/ronanhall/Mobility_Game/wiki/Style-Guide)
+1. [Art Guide](https://github.com/ronanhall/Mobility_Game/wiki/Art-Guide)
 1. [Aesthetics](https://github.com/ronanhall/Mobility_Game/wiki/Aesthetics)
 1. [Tech Guide](https://github.com/ronanhall/Mobility_Game/wiki/Tech-Guide)
 1. [Sound](https://github.com/ronanhall/Mobility_Game/wiki/Sound)
