@@ -27,6 +27,9 @@
 
 **Red**
 
+![Colour Palette red](https://user-images.githubusercontent.com/101627340/199383521-110a83f4-3142-4ded-8e03-45c375101204.png)
+
+
 **Yellow**
 
 ![Colour Palette yellow](https://user-images.githubusercontent.com/101627340/199382946-77a792d2-54b8-4800-9cce-4895fb5eff02.png)
