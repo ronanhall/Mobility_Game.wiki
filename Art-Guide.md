@@ -13,6 +13,9 @@
 
 **Orange**
 
+![Colour Palette orange](https://user-images.githubusercontent.com/101627340/199382878-b9f1a144-42ea-42d1-82fe-3ce3cbe5376d.png)
+
+
 ### Secondary Colours
 **White**
 
@@ -20,9 +23,14 @@
 
 **Black**
 
+![Colour Palette black](https://user-images.githubusercontent.com/101627340/199382899-d01f26ab-17e0-4cb9-bd6c-f4e71b9dc7c4.png)
+
 **Red**
 
 **Yellow**
+
+![Colour Palette yellow](https://user-images.githubusercontent.com/101627340/199382946-77a792d2-54b8-4800-9cce-4895fb5eff02.png)
+
 
 ## Levels
 **Floors**
