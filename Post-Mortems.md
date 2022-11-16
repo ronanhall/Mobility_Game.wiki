@@ -1,4 +1,5 @@
-# What Went Well
+# Semester 1
+### What Went Well
 * Completed a vertical slice
 * Testing was run successfully
 * Submitted everything on time
@@ -11,13 +12,13 @@
 * Learnt to use and implement industry standard programs (GitHub, GitHub Desktop, Trello)
 * Worked well individually
 
-# What Went Wrong
+### What Went Wrong
 * Communication was severely lacking
 * Trello wasn’t used correctly
 * Didn’t regularly update team members on progress of tasks
 * Worked individually too much, didn't work as a proper team most of the time
 
-# What We Could Have Done Differently
+### What We Could Have Done Differently
 * Had a more varied team
 * People stepping up to do other roles instead of everyone doing the same role (3D modelling)
 * Had better communication and updates between team members
@@ -26,3 +27,21 @@
 * Work on multiple different aspects of the game rather than the same things 
 * Have better deadline communication between team members
 * Testing could have been done more precisely and had some broader questions
+
+***
+
+# Semester 2
+### What Went Well
+
+### What Went Wrong
+
+### What We Could Have Done Differently
+
+***
+
+# Perth Games Festival
+### What Went Well
+
+### What Went Wrong
+
+### What We Could Have Done Differently
