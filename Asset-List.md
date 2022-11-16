@@ -2,10 +2,9 @@
 ### Player Assets
 * **Bounce gun**: The bounce gun allows the player to traverse the map quickly. The stylized design depicts a funnel that the bounce pads load into before they are ready to fire into the world, and the glowing blue power can be seen behind windows along the gun.
 * **Bounce pads**: Matching with the stylized gun, the bounce pads fire onto the ground as a flat disc that springs the player up when they stand on it. 
+
 ![Bounce Gun left quarter](https://user-images.githubusercontent.com/101627340/197105663-09da0086-b73e-4f16-9223-3be54fe45561.png)
-
 ![Bounce Pad top angle](https://user-images.githubusercontent.com/101627340/197105673-00218bc3-c5ad-4969-9105-2f69524d4251.png)
-
 
 ### Boosts
 * Speed boost (temporarily increases player speed)
@@ -18,13 +17,14 @@
 ![Turret angled](https://user-images.githubusercontent.com/101627340/197105708-d3b0e509-96a0-4fce-8684-10e1b04e8b17.png)
 ![slimes](https://user-images.githubusercontent.com/101627340/197105726-5483b6a2-b591-4fb5-8ecd-b4e7c968ed33.JPG)
 
-
 # Level Assets
 ### Science Lab
 * Basic pipette
 * Beaker (empty and filled)
+* Bench - plain (3 types)
+* Bench with sink (3 types)
 * Book
-* bottle stopper ( also made for test tubes and flasks)
+* Bottle stopper (also made for test tubes and flasks)
 * Brown bottles (2 types, both labelled and unlabeled)
 * Bunsen burner (with 3 types of tubing)
 * Clamp
@@ -35,17 +35,15 @@
 * Gas tap (2 types)
 * Gauze mat
 * Glass stirring rod
-* lab door (2 types)
-* lab tray
+* Lab door (2 types)
+* Lab tray
 * Laptop
-* measuring cylinder ( filled and empty) 
-* petri dish
-* Plain bench (3 types)
-* Bench with sink (3 types)
+* Measuring cylinder (filled and empty) 
+* Petri dish
 * Rebar (straight and dented)
-* ring stand
-* stool
-* test tube (filled and empty)
+* Ring stand
+* Stool
+* Test tube (filled and empty)
 * Test tube stand 
 * Thermometer 
 * Tissue box
@@ -67,10 +65,11 @@
 * Ceiling light
 * Chair
 * Coffee table
-* Computer 
+* Computer
+* Corner table
 * Couch (2 types)
 * Desk
-* Door ( single and door frame)
+* Door (single and door frame)
 * Doughnuts (single, iced, plated, in box)
 * Floor Lamp
 * Mug (filled and empty)
@@ -82,8 +81,6 @@
 * Wheelie chair (4 types) 
 
 ![office models](https://user-images.githubusercontent.com/101627340/197472136-73bfa58a-6a34-4a9e-bcc4-d6c7ab9ad029.png)
-
-
 
 ### Alien Planet
 * Crystal formation
@@ -103,6 +100,7 @@
 ### Toy Room
 * Ball (3 types)
 * Bed
+* Birthday cone (3 types)
 * Book (3 types)
 * Bookshelf
 * Bucket
@@ -113,9 +111,11 @@
 * Drawer
 * Eraser
 * Gift box (2 types)
+* Lamp
 * Pencil (3 types)
 * Ruler
 * Table
+* Toy car (2 types)
 * Toy truck
 * Toy turret
 * Wardrobe
@@ -157,12 +157,8 @@
 * Cargo tarp
 
 ![construction](https://user-images.githubusercontent.com/101627340/197106722-6fb26206-80f1-44c4-bae5-6808cc1dca56.JPG)
-
 ![Cranes](https://user-images.githubusercontent.com/101627340/197106727-4e817218-5f39-4d82-a9be-ba3913eac086.png)
-
 ![paint stuff](https://user-images.githubusercontent.com/101627340/197106742-cfd2076a-22f6-404e-960d-14a2a97272a2.JPG)
-
-
 
 ### Steampunk
 * Armchair
@@ -209,6 +205,8 @@
 * Wall with pipes
 
 # Animations
+* **Explosion cutscene:** A cutscene that plays after the Tutorial Level depicting the portal exploding and sending the four different dimensions into the science lab.
+* **Complete cutscene:** A cutscene that plays at the end of the game depicting the portal pieces coming together and sending the four different dimensions back into their own worlds.
 
 # Interface
 ### Menu Screens
@@ -216,12 +214,13 @@
 * **Level select menu**: Allows the player to select a specific level to play.
 * **Leaderboard menu**: Displays the worldwide top 5 scores for each specific level.
 * **Controls menu**: Tells the player about the controls of the game.
-* **Options menu**: Allows the player to change options such as volume, resolution, and sensitivity. 
-* **Pause menu**: Pops up when the player is playing the game and presses "ESC". This allows the player to pause the game, and then either resume it, restart the level, go back to the main menu, or quit the game.
+* **Options menu**: Allows the player to change options such as music volume, SFX volume, and mouse sensitivity. 
+* **Pause menu**: Pops up when the player is playing the game and presses "ESC". This allows the player to pause the game, and then either resume it, restart the level, view the controls, view the options, or go back to the main menu.
 * **Score submit menu**: Pops up once the player has completed a level. This allows the player to submit their score for the level to the online leaderboard of the game using LootLocker.
 
 ### Onscreen UI
 * **Crosshair**: Guide for where the bounce-pad gun will shoot.
 * **Speedometer**: Displays how fast the player is going in km/h.
+* **Speed boost metre**: Displays the amount of boosting power the player has.
 * **Ammo counter**: Displays the amount of ammo the player has for that level. If it reaches 0, the player can't shoot.
 * **Timer**: Displays the time taken for the player to complete the level.
