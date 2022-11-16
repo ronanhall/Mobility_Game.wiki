@@ -52,7 +52,7 @@ Displays the 10 best scores for each level.
 Tells the player the controls of the game.
 
 **Options:**
-Allows the player to adjust settings, such as music volume and mouse sensitivity.
+Allows the player to adjust settings, such as music volume, SFX volume, and mouse sensitivity.
 
 **Exit:**
 Quits the game.
@@ -66,23 +66,17 @@ Allows the player to submit their name and score to the level's leaderboard.
 ***
 
 ### Main Game Features
-**Bounce pad gun:**
-As mentioned earlier, the player is equipped with a bounce pad gun that fires out bounce pads when shot. This gun needs to be used strategically, as it has a certain number of bullets per level for the player to use.
+**Bounce pad gun:** As mentioned earlier, the player is equipped with a bounce pad gun that fires out bounce pads when shot. This gun needs to be used strategically, as it has a certain number of ammo per level for the player to use.
 
-**Bounce pads:** 
-The bounce pads allow the player to reach bigger heights when interacted with compared to jumping. These can be used to bounce over obstacles, reach new areas, or wall run at higher points.
+**Bounce pads:** The bounce pads allow the player to reach bigger heights when interacted with compared to jumping. These can be used to bounce over obstacles, reach new areas, or wall run at higher points.
 
-**Wall running:**
-When the player is in the air and close to a wall, they are able to wall run along that wall and wall jump off of it. This allows for greater speed and further jumps; plus it allows the player to avoid obstacles/enemies and reach new areas/heights.
+**Wall running:** When the player is in the air and close to a wall, they are able to wall run along that wall and wall jump off of it. This allows for greater speed and further jumps; plus it allows the player to avoid obstacles/enemies and reach new areas/heights.
 
-**Enemies:**
-Enemies will populate levels with the goal to slow down the player. They will do this by shooting bullets at the player that temporarily slow the player down. 
+**Enemies:** Enemies will populate levels with the goal to slow down the player. They will do this by shooting bullets at the player that temporarily slow the player down. 
 
-**Levels:**
-Each level of _Mobility_ will be extremely distinct from one another. There will be 4 major themes for the levels: Alien Planet, Toy Room, Construction Site and Steampunk. Each will have its own unique art style and assets, such as platforms, obstacles, and music, for the player to interact with.
+**Levels:** Each level of _Mobility_ will be extremely distinct from one another. There will be 4 major themes for the levels: Alien Planet, Toy Room, Construction Site, and Steampunk. Each will have its own unique art style and assets, such as platforms, obstacles, and music, for the player to interact with.
 
-**Score:**
-The score will be calculated at the end of each level, based on the time it takes for the player to complete it. The aim of the game is to finish the level as quickly as possible, meaning the lower they score, the quicker they have gone. This means the player will aim to have the lowest score possible, similar to a game of golf.
+**Score:** The score will be calculated at the end of each level, based on the time it takes for the player to complete it. The aim of the game is to finish the level as quickly as possible, meaning the lower they score, the quicker they have gone. This means the player will aim to have the lowest score possible, similar to a game of golf.
 
 ***
 
