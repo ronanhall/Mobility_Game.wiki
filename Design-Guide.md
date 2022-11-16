@@ -9,14 +9,13 @@
 ## Design Pillars
 1. **Fast-Paced speed running:** The aim of the game is for the player to get from point A to point B as fast as they can. There will be boosts to help them along the way and obstacles that will slow them down.
 
-1. **No combat:** Although there are enemies that can kill the player, there will be no mechanics that will allow the player to defeat these enemies. Thus, the player must rely on their skills to complete the level without being killed.
+1. **No combat:** Although there are enemies that can slow down the player, there will be no mechanics that will allow the player to defeat these enemies. Thus, the player must rely on their skills to complete the level without being hindered.
 
-1. **Strategize with boosts:** Boosts such as speed ups, shields, and greater jumping power will be implemented across the map in which players can choose to collect or not collect to help them complete the level with the fastest time.
+1. **Strategize with abilities:** The player is given a limited amount of speed boosts and bounce pads and so much choose when and where they use these abilities. Speed boost refills will be implemented across the map in which players can choose to collect or not collect to help them complete the level with the fastest time.
 
 1. **Compete with other players:** The score players attain when completing a level will be recorded and sent to a leader board, where they can compare their scores with themselves or with other people. The lower the score, the higher they rank (like golf).
 
 1. **Different dimensions:** Levels will be designed according to certain themes and locations where the player will be teleported to at the end of each stage.
-
 
 ## Personas
 ### The Professional Gamer
