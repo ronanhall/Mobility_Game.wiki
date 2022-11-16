@@ -212,7 +212,7 @@
 ### Menu Screens
 * **Main menu**: Allows the player to play the game and access all the other menus.
 * **Level select menu**: Allows the player to select a specific level to play.
-* **Leaderboard menu**: Displays the worldwide top 5 scores for each specific level.
+* **Leaderboard menu**: Displays the 10 best scores for each level.
 * **Controls menu**: Tells the player about the controls of the game.
 * **Options menu**: Allows the player to change options such as music volume, SFX volume, and mouse sensitivity. 
 * **Pause menu**: Pops up when the player is playing the game and presses "ESC". This allows the player to pause the game, and then either resume it, restart the level, view the controls, view the options, or go back to the main menu.
