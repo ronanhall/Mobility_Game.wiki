@@ -72,7 +72,7 @@
 * Solved issues before they arose + Resourceful
 
 ### What Went Wrong
-*PGF could have marketed itself better
+* PGF could have marketed itself better
 
 ### What We Could Have Done Differently
 * Less marketing material
